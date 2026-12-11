@@ -140,6 +140,7 @@ flowchart LR
 ```bash
 # Build host dependencies (no gcc, clang, libc, or CUDA toolkit needed)
 sudo apt-get install nasm binutils dosfstools mtools xorriso python3
+#On MacOS: brew install nasm binutils dosfstools mtools xorriso python3 llvm lld qemu x86_64-elf-grub
 
 git clone https://github.com/alesha-pro/llm.asm.git && cd llm.asm
 
